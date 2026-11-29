@@ -1,0 +1,36 @@
+# ===== Python =====
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 模型权重（约 1.3GB，运行时会自动下载）=====
+models/
+
+# ===== 下载的 torch CUDA 轮子（约 2.5GB）=====
+wheels/
+
+# ===== 生成/测试输出 =====
+output/
+
+# ===== 参考音色：不提交音频文件（个人声音），只保留 voice/README.md =====
+voice/*
+!voice/README.md
+
+# ===== 运行时缓存 =====
+mplconfig/
+
+# ===== 日志 =====
+*.log
+*_log*.txt
+install_log*.txt
+
+# ===== 本机专用的 DSH 接入包（不提交）=====
+dsh-bundle/
+
+# ===== 本地冒烟测试脚本（含绝对路径，不提交）=====
+smoke_test.py
+
+# ===== IDE =====
+.idea/
+.vscode/

@@ -1,0 +1,11 @@
+# 注意：torch 需要 CUDA 版才能用 GPU。
+# Windows 上直接 `pip install torch` 默认装的是 CPU 版，会没有 GPU 加速。
+# 建议先单独安装 CUDA 版 torch/torchaudio，例如：
+#   python -m pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu124
+torch
+torchaudio
+f5-tts
+mcp
+uvicorn
+soundfile
+numpy
