@@ -97,13 +97,13 @@ Windows 直接双击 `run.bat`，或：
 # 合成并直接拿到 WAV 二进制
 curl -X POST http://<本机IP>:8765/tts \
   -H "Content-Type: application/json" \
-  -d '{"text":"你好，我是本地语音助手"}' \
+  -d '{"text":"你好，这是克隆出来的声音"}' \
   -o out.wav
 ```
 
 ### 3. 固定音色
 
-把你想用的音色录 5~15 秒（单人、安静环境），存成 `voice/ref.wav`，
+把你想用的音色(被克隆的声音)录 5~15 秒（单人、安静环境），存好放在这个路径 `voice/ref.wav`，
 并把录音内容填到 `config.json` 的 `ref_text`，克隆效果更好。详见 `voice/README.md`。
 
 ## 常见问题
